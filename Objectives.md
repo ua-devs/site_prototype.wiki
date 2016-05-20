@@ -1,4 +1,7 @@
-* Create pages for site index, student dashboard. (Priority) 
+* Create pages for site index, student dashboard. (Priority)
+ * Student's Authentication 
+ * View Student's Grade
+ * View Student's Payment Balance and History.
 * Develop additional features for the site.
 
 ---
